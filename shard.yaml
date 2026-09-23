@@ -1,8 +1,9 @@
 shard-spec: "0.2.0"
-version: "0.1.0"
+version: "0.1.1"
 name: NUU Track
 shorthand: trk
 description: Interact with NUU Track (opinions, events, effects) from the Flint workspace via the track CLI.
 
 dependencies:
   - source: NUU-Cognition/shard-flint
+    version: "0.3.0"
